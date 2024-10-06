@@ -1,5 +1,3 @@
-### Setup
-
 #### Dependencies
 
 1. **`apt-ftparchive`** <br>
