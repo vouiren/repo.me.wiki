@@ -1,0 +1,1 @@
+<p align="center">Special thanks and credits to: <a href="https://github.com/Supermamon/">Supermamon</a> for <a href="https://github.com/supermamon/Reposi3">Reposi3</a> (the base) & <a href="https://github.com/Diatrus/">Diatrus</a> for <code>apt-ftparchive</code> on macOS.</p>
